@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		mkoEBOn5JJxGMmDw9NbzYyGuH1I=
+		TEd/39vdm/qr4KNUjGIGCZ/2aM8=
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/arm64-apple-watchos.abi.json</key>
 		<data>
-		XlAp3CJjDFKBjN9sMNaCJ0H+CsE=
+		nETrS2liSRhX8IcdFwrBGWHpMsw=
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/arm64_32-apple-watchos.abi.json</key>
 		<data>
-		XlAp3CJjDFKBjN9sMNaCJ0H+CsE=
+		nETrS2liSRhX8IcdFwrBGWHpMsw=
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>
 		<data>
@@ -85,11 +85,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			XlAp3CJjDFKBjN9sMNaCJ0H+CsE=
+			nETrS2liSRhX8IcdFwrBGWHpMsw=
 			</data>
 			<key>hash2</key>
 			<data>
-			uOp6HOmaTlEhj2oJVB6tXWNfeRC+jYxADaqvwlQIqu4=
+			yq49m3Cjt31X/HAH0dY74lFxhPonrqhgx8DURjUrDMk=
 			</data>
 		</dict>
 		<key>Modules/KochavaTracking.swiftmodule/arm64-apple-watchos.private.swiftinterface</key>
@@ -129,11 +129,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			XlAp3CJjDFKBjN9sMNaCJ0H+CsE=
+			nETrS2liSRhX8IcdFwrBGWHpMsw=
 			</data>
 			<key>hash2</key>
 			<data>
-			uOp6HOmaTlEhj2oJVB6tXWNfeRC+jYxADaqvwlQIqu4=
+			yq49m3Cjt31X/HAH0dY74lFxhPonrqhgx8DURjUrDMk=
 			</data>
 		</dict>
 		<key>Modules/KochavaTracking.swiftmodule/arm64_32-apple-watchos.private.swiftinterface</key>

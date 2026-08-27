@@ -1,13 +1,13 @@
 {
-  "originHash" : "a30986b0ed095a6a08090c16df60061a549ec717fe2ef20600161fbbb9af3991",
+  "originHash" : "aa039bcc57da090fb73b9c937cdbda2ade21aebbfb3d236d7acb51aaee48b55f",
   "pins" : [
     {
       "identity" : "apple-swiftpackage-kochavanetworking-xcframework",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Kochava/Apple-SwiftPackage-KochavaNetworking-XCFramework",
       "state" : {
-        "revision" : "18f258bb7594f4d3b50fd920a0552ba17fd7962d",
-        "version" : "10.1.0"
+        "revision" : "f1dbe0cf9ce8282f84e7ad58d84449a8e451a76a",
+        "version" : "11.0.0"
       }
     }
   ],
