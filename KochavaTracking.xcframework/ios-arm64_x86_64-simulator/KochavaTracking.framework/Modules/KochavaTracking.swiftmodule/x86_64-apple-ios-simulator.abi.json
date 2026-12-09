@@ -3473,238 +3473,238 @@
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 6235,
+      "offset": 6552,
       "length": 12,
       "value": "\"datapoints\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 6393,
+      "offset": 6710,
       "length": 37,
       "value": "\"KochavaTracking.Tracking.Datapoints\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 8227,
+      "offset": 8544,
       "length": 54,
       "value": "\"Tracking.Datapoints.deviceLimitAdTrackingBoolAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 8312,
+      "offset": 8629,
       "length": 23,
       "value": "\"device_limit_tracking\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 8360,
+      "offset": 8677,
       "length": 6,
       "value": "\"data\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "BooleanLiteral",
-      "offset": 8401,
+      "offset": 8718,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "BooleanLiteral",
-      "offset": 8572,
+      "offset": 8889,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 12512,
+      "offset": 12829,
       "length": 39,
       "value": "\"Tracking.Datapoints.idfaStringAdapter\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 12582,
+      "offset": 12899,
       "length": 6,
       "value": "\"idfa\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 12631,
+      "offset": 12948,
       "length": 35,
       "value": "\"Identifier for Advertisers (IDFA)\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "Dictionary",
-      "offset": 12735,
+      "offset": 13052,
       "length": 421,
       "value": "[(\"info\", \"The advertising identifier is an alphanumeric string that’s unique to each device, and which is only used for advertising.  This string is used for frequency capping, attribution, conversion events, estimating the number of unique users, advertising fraud detection, and debugging.  Devices must request tracking authorization before it can get this identifier.\")]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 13198,
+      "offset": 13515,
       "length": 28,
       "value": "\"KochavaNetworking.Topic.UI\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "BooleanLiteral",
-      "offset": 13246,
+      "offset": 13563,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 13323,
+      "offset": 13640,
       "length": 6,
       "value": "\"data\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "BooleanLiteral",
-      "offset": 13364,
+      "offset": 13681,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "Array",
-      "offset": 13476,
+      "offset": 13793,
       "length": 40,
       "value": "[0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 1.3]"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "BooleanLiteral",
-      "offset": 13567,
+      "offset": 13884,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "BooleanLiteral",
-      "offset": 13603,
+      "offset": 13920,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "FloatLiteral",
-      "offset": 13647,
+      "offset": 13964,
       "length": 4,
       "value": "15.0"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 14498,
+      "offset": 14815,
       "length": 72,
       "value": "\"IDFA collection did receive zeroes when ATT authorized (synchronously)\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 14870,
+      "offset": 15187,
       "length": 63,
       "value": "\"Measurement.Sessions.currentSessionReportDictionaryAppendTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 14971,
+      "offset": 15288,
       "length": 83,
       "value": "\"Tracking.Datapoints.Measurement.Sessions.currentSessionReportDictionaryAppendTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 15145,
+      "offset": 15462,
       "length": 5,
       "value": "\"key\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 15152,
+      "offset": 15469,
       "length": 18,
       "value": "\"idfa_retry_count\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 15200,
+      "offset": 15517,
       "length": 7,
       "value": "\"count\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "IntegerLiteral",
-      "offset": 15209,
+      "offset": 15526,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 16640,
+      "offset": 16957,
       "length": 73,
       "value": "\"IDFA collection did receive zeroes when ATT authorized (asynchronously)\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 16943,
+      "offset": 17260,
       "length": 63,
       "value": "\"Measurement.Sessions.currentSessionReportDictionaryAppendTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 17040,
+      "offset": 17357,
       "length": 83,
       "value": "\"Tracking.Datapoints.Measurement.Sessions.currentSessionReportDictionaryAppendTask\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 17202,
+      "offset": 17519,
       "length": 5,
       "value": "\"key\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 17209,
+      "offset": 17526,
       "length": 18,
       "value": "\"idfa_retry_count\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "StringLiteral",
-      "offset": 17253,
+      "offset": 17570,
       "length": 7,
       "value": "\"count\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "IntegerLiteral",
-      "offset": 17262,
+      "offset": 17579,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Tracking.Datapoints.swift",
       "kind": "BooleanLiteral",
-      "offset": 20544,
+      "offset": 20861,
       "length": 5,
       "value": "false"
     },
@@ -3972,7 +3972,7 @@
       "kind": "StringLiteral",
       "offset": 2308,
       "length": 8,
-      "value": "\"11.0.0\""
+      "value": "\"11.1.0\""
     },
     {
       "filePath": "\/Users\/johnbushnell\/Code\/Kochava\/Apple-SwiftPackage-KochavaTracking\/Sources\/KochavaTracking\/Product.swift",

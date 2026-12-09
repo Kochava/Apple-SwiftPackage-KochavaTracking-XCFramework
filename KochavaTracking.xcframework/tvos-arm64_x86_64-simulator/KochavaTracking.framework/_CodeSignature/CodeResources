@@ -14,11 +14,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		94ComveiJ9VGEyGKQDnpvCueTkw=
+		B2LYaCaBHbmtxEZRU9sA7ZAZAqU=
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/arm64-apple-tvos-simulator.abi.json</key>
 		<data>
-		u4zXwMOx/4DGIA/saGFvmErp7vM=
+		/4Lhl4XauxgAub2GNyU/k4iGalk=
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -34,7 +34,7 @@
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/x86_64-apple-tvos-simulator.abi.json</key>
 		<data>
-		u4zXwMOx/4DGIA/saGFvmErp7vM=
+		/4Lhl4XauxgAub2GNyU/k4iGalk=
 		</data>
 		<key>Modules/KochavaTracking.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
 		<data>
@@ -77,7 +77,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nD/7h9bmvV9EQu0J69KkCv8QMbSvrwUgveDcLUF1ts8=
+			0sLXvm/sJbQT5RqGBRGr4KTqUjIMsi8YZ8/LCodb7mk=
 			</data>
 		</dict>
 		<key>Modules/KochavaTracking.swiftmodule/arm64-apple-tvos-simulator.private.swiftinterface</key>
@@ -105,7 +105,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nD/7h9bmvV9EQu0J69KkCv8QMbSvrwUgveDcLUF1ts8=
+			0sLXvm/sJbQT5RqGBRGr4KTqUjIMsi8YZ8/LCodb7mk=
 			</data>
 		</dict>
 		<key>Modules/KochavaTracking.swiftmodule/x86_64-apple-tvos-simulator.private.swiftinterface</key>
